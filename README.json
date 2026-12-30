@@ -19,7 +19,7 @@
             "open_issues": 2,
             "owner": "ashishpatel26",
             "repo": "365-Days-Computer-Vision-Learning-Linkedin-Post",
-            "stars": 854,
+            "stars": 856,
             "topics": [
               "computer-vision",
               "cvpr",
@@ -58,7 +58,7 @@
             "open_issues": 3,
             "owner": "ashishpatel26",
             "repo": "Treasure-of-Transformers",
-            "stars": 1186,
+            "stars": 1190,
             "topics": [
               "awesome",
               "bert",
@@ -96,10 +96,10 @@
             "language": "Jupyter Notebook",
             "license": null,
             "last_commit": "2025-08-01T12:17:07Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "ashishpatel26",
             "repo": "Andrew-NG-Notes",
-            "stars": 3859,
+            "stars": 3869,
             "topics": [
               "andrew-ng",
               "andrew-ng-course",
@@ -140,7 +140,7 @@
             "open_issues": 21,
             "owner": "aymericdamien",
             "repo": "TopDeepLearning",
-            "stars": 6476,
+            "stars": 6475,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -162,11 +162,11 @@
             "id": 21872392,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T14:46:58Z",
-            "open_issues": 44,
+            "last_commit": "2026-12-29T19:05:25Z",
+            "open_issues": 22,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74956,
+            "stars": 75048,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -184,10 +184,10 @@
             "language": null,
             "license": null,
             "last_commit": "2024-05-17T14:24:27Z",
-            "open_issues": 97,
+            "open_issues": 99,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23675,
+            "stars": 23689,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -208,7 +208,7 @@
             "open_issues": 3,
             "owner": "ashishpatel26",
             "repo": "Real-time-ML-Project",
-            "stars": 780,
+            "stars": 785,
             "topics": [
               "application",
               "deep-learning",
@@ -243,11 +243,11 @@
             "id": 21289110,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T23:04:26Z",
-            "open_issues": 22,
+            "last_commit": "2026-12-29T07:41:06Z",
+            "open_issues": 28,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 338656,
+            "stars": 343468,
             "topics": [
               "awesome",
               "awesome-list",
@@ -272,10 +272,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2024-05-10T07:38:24Z",
-            "open_issues": 56,
+            "open_issues": 133,
             "owner": "fighting41love",
             "repo": "funNLP",
-            "stars": 84868,
+            "stars": 85326,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -293,10 +293,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-06-17T05:43:09Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "likedan",
             "repo": "Awesome-CoreML-Models",
-            "stars": 7082,
+            "stars": 7088,
             "topics": [
               "apple",
               "awesome",
@@ -365,7 +365,7 @@
             "open_issues": 0,
             "owner": "benedekrozemberczki",
             "repo": "awesome-graph-classification",
-            "stars": 4805,
+            "stars": 4802,
             "topics": [
               "attention-mechanism",
               "classification-algorithm",
@@ -443,11 +443,11 @@
             "id": 144863525,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-01T15:11:40Z",
-            "open_issues": 45,
+            "last_commit": "2026-12-19T17:13:46Z",
+            "open_issues": 47,
             "owner": "EthicalML",
             "repo": "awesome-production-machine-learning",
-            "stars": 21132,
+            "stars": 21197,
             "topics": [
               "awesome",
               "awesome-list",
@@ -485,10 +485,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-06-12T08:11:59Z",
-            "open_issues": 48,
+            "open_issues": 49,
             "owner": "ujjwalkarn",
             "repo": "Machine-Learning-Tutorials",
-            "stars": 18406,
+            "stars": 18451,
             "topics": [
               "awesome",
               "awesome-list",
@@ -521,7 +521,7 @@
             "open_issues": 7,
             "owner": "NirantK",
             "repo": "awesome-project-ideas",
-            "stars": 9397,
+            "stars": 9429,
             "topics": [
               "awesome",
               "awesome-list",
@@ -550,10 +550,10 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2020-12-03T17:58:42Z",
-            "open_issues": 8,
+            "open_issues": 10,
             "owner": "src-d",
             "repo": "awesome-machine-learning-on-source-code",
-            "stars": 6683,
+            "stars": 6700,
             "topics": [
               "awesome",
               "awesome-list",
@@ -576,7 +576,7 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2024-06-11T16:51:05Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "hibayesian",
             "repo": "awesome-automl-papers",
             "stars": 4168,
@@ -605,7 +605,7 @@
             "open_issues": 28,
             "owner": "jphall663",
             "repo": "awesome-machine-learning-interpretability",
-            "stars": 4089,
+            "stars": 4102,
             "topics": [
               "ai-safety",
               "awesome",
@@ -647,7 +647,7 @@
             "open_issues": 15,
             "owner": "pliang279",
             "repo": "awesome-multimodal-ml",
-            "stars": 6959,
+            "stars": 6961,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -677,10 +677,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-07-28T08:44:09Z",
-            "open_issues": 12,
+            "open_issues": 16,
             "owner": "fendouai",
             "repo": "Awesome-Chatbot",
-            "stars": 2197,
+            "stars": 2199,
             "topics": [
               "awesome",
               "chatbot",
@@ -741,7 +741,7 @@
             "open_issues": 7,
             "owner": "prateekiiest",
             "repo": "Code-Sleep-Python",
-            "stars": 497,
+            "stars": 499,
             "topics": [
               "analysis",
               "caesar-cipher",
@@ -773,11 +773,11 @@
             "id": 110871367,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-13T14:08:56Z",
-            "open_issues": 37,
+            "last_commit": "2026-12-29T22:46:44Z",
+            "open_issues": 30,
             "owner": "leipzig",
             "repo": "awesome-reproducible-research",
-            "stars": 418,
+            "stars": 419,
             "topics": [
               "awesome",
               "awesome-list",
@@ -806,7 +806,7 @@
             "open_issues": 2,
             "owner": "saadhaxxan",
             "repo": "Awesome-Python-Projects",
-            "stars": 134,
+            "stars": 136,
             "topics": [
               "list",
               "programming-exercises",
@@ -840,7 +840,7 @@
             "open_issues": 2,
             "owner": "moadmmh",
             "repo": "Awesome-OpenCV",
-            "stars": 124,
+            "stars": 126,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -858,10 +858,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-05-26T12:28:00Z",
-            "open_issues": 91,
+            "open_issues": 92,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29253,
+            "stars": 29329,
             "topics": [
               "awesome",
               "awesome-list",
@@ -888,11 +888,11 @@
             "id": 47184304,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-20T23:32:14Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-17T20:49:06Z",
+            "open_issues": 23,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19198,
+            "stars": 19234,
             "topics": [
               "awesome",
               "awesome-list",
@@ -922,7 +922,7 @@
             "open_issues": 3,
             "owner": "giswqs",
             "repo": "earthengine-py-notebooks",
-            "stars": 1571,
+            "stars": 1576,
             "topics": [
               "earth-engine",
               "earthengine",
@@ -954,7 +954,7 @@
             "open_issues": 4,
             "owner": "akshaybhatia10",
             "repo": "ComputerVision-Projects",
-            "stars": 274,
+            "stars": 275,
             "topics": [
               "computer-vision",
               "opencv",
@@ -979,7 +979,7 @@
             "open_issues": 0,
             "owner": "anuragreddygv323",
             "repo": "computer-vision-projects",
-            "stars": 112,
+            "stars": 113,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1000,7 +1000,7 @@
             "open_issues": 3,
             "owner": "PacktPublishing",
             "repo": "OpenCV-Computer-Vision-Projects-with-Python",
-            "stars": 135,
+            "stars": 137,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1021,7 +1021,7 @@
             "open_issues": 1,
             "owner": "gmalivenko",
             "repo": "awesome-computer-vision-models",
-            "stars": 546,
+            "stars": 548,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1059,11 +1059,11 @@
             "id": 30907774,
             "language": "Jupyter Notebook",
             "license": null,
-            "last_commit": "2026-12-02T01:00:43Z",
+            "last_commit": "2026-12-30T03:29:56Z",
             "open_issues": 220,
             "owner": "spmallick",
             "repo": "learnopencv",
-            "stars": 23270,
+            "stars": 23296,
             "topics": [
               "ai",
               "computer-vision",
@@ -1098,7 +1098,7 @@
             "open_issues": 5,
             "owner": "kmario23",
             "repo": "deep-learning-drizzle",
-            "stars": 13005,
+            "stars": 13015,
             "topics": [
               "artificial-intelligence-algorithms",
               "artificial-neural-networks",
@@ -1140,7 +1140,7 @@
             "open_issues": 15,
             "owner": "rhiever",
             "repo": "Data-Analysis-and-Machine-Learning-Projects",
-            "stars": 6789,
+            "stars": 6797,
             "topics": [
               "data-analysis",
               "data-science",
@@ -1168,7 +1168,7 @@
             "open_issues": 1,
             "owner": "leikunx",
             "repo": "AI_projects",
-            "stars": 561,
+            "stars": 563,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1189,7 +1189,7 @@
             "open_issues": 9,
             "owner": "alexattia",
             "repo": "Data-Science-Projects",
-            "stars": 1197,
+            "stars": 1202,
             "topics": [
               "challenge",
               "hackerrank",
@@ -1216,7 +1216,7 @@
             "open_issues": 13,
             "owner": "robsalgado",
             "repo": "personal_data_science_projects",
-            "stars": 363,
+            "stars": 361,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1237,7 +1237,7 @@
             "open_issues": 0,
             "owner": "tuangauss",
             "repo": "DataScienceProjects",
-            "stars": 839,
+            "stars": 845,
             "topics": [
               "data-science",
               "data-visualization",
@@ -1262,7 +1262,7 @@
             "open_issues": 1,
             "owner": "TheCodex-Me",
             "repo": "Projects",
-            "stars": 191,
+            "stars": 192,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1283,7 +1283,7 @@
             "open_issues": 11,
             "owner": "nitinkaushik01",
             "repo": "Deep_and_Machine_Learning_Projects",
-            "stars": 662,
+            "stars": 664,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1304,7 +1304,7 @@
             "open_issues": 9,
             "owner": "alexattia",
             "repo": "Data-Science-Projects",
-            "stars": 1197,
+            "stars": 1202,
             "topics": [
               "challenge",
               "hackerrank",
@@ -1331,7 +1331,7 @@
             "open_issues": 15,
             "owner": "D-X-Y",
             "repo": "AutoDL-Projects",
-            "stars": 1583,
+            "stars": 1581,
             "topics": [
               "autodl",
               "automl",
@@ -1379,7 +1379,7 @@
             "open_issues": 1,
             "owner": "gaoisbest",
             "repo": "NLP-Projects",
-            "stars": 587,
+            "stars": 590,
             "topics": [
               "dialogue-systems",
               "information-extraction",
@@ -1434,7 +1434,7 @@
             "open_issues": 3,
             "owner": "anujvyas",
             "repo": "Natural-Language-Processing-Projects",
-            "stars": 264,
+            "stars": 265,
             "topics": [
               "lemmatization",
               "natural-language-processing",
@@ -1486,7 +1486,7 @@
             "open_issues": 25,
             "owner": "zziz",
             "repo": "pwc",
-            "stars": 15298,
+            "stars": 15289,
             "topics": [
               "code",
               "cvpr",
@@ -1516,7 +1516,7 @@
             "open_issues": 14,
             "owner": "RedditSota",
             "repo": "state-of-the-art-result-for-machine-learning-problems",
-            "stars": 8880,
+            "stars": 8876,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1537,7 +1537,7 @@
             "open_issues": 0,
             "owner": "louisfb01",
             "repo": "Best_AI_paper_2020",
-            "stars": 2240,
+            "stars": 2237,
             "topics": [
               "2020",
               "ai",
@@ -1635,10 +1635,10 @@
             "language": null,
             "license": null,
             "last_commit": "2024-01-19T15:03:03Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "klemenjak",
             "repo": "nilm-papers-with-code",
-            "stars": 146,
+            "stars": 147,
             "topics": [
               "awesome-list",
               "energy-disaggregation",
@@ -1669,7 +1669,7 @@
             "open_issues": 2,
             "owner": "Hardy-Uint",
             "repo": "awesome-3D-vision",
-            "stars": 609,
+            "stars": 608,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:36.760Z"
@@ -1690,7 +1690,7 @@
             "open_issues": 32,
             "owner": "NELSONZHAO",
             "repo": "zhihu",
-            "stars": 3519,
+            "stars": 3521,
             "topics": [
               "autoencoder",
               "convolutional-neural-networks",
@@ -1721,7 +1721,7 @@
             "open_issues": 0,
             "owner": "Bjarten",
             "repo": "computer-vision-ND",
-            "stars": 137,
+            "stars": 136,
             "topics": [
               "char",
               "cnn",
@@ -1763,7 +1763,7 @@
             "open_issues": 69,
             "owner": "mrdbourke",
             "repo": "tensorflow-deep-learning",
-            "stars": 5950,
+            "stars": 5945,
             "topics": [
               "curriculum",
               "deep-learning",
@@ -1792,7 +1792,7 @@
             "open_issues": 1,
             "owner": "The-AI-Summer",
             "repo": "Deep-Learning-In-Production",
-            "stars": 1267,
+            "stars": 1261,
             "topics": [
               "ai",
               "cloud",
@@ -1877,7 +1877,7 @@
             "open_issues": 5,
             "owner": "kmario23",
             "repo": "deep-learning-drizzle",
-            "stars": 13005,
+            "stars": 13015,
             "topics": [
               "artificial-intelligence-algorithms",
               "artificial-neural-networks",
@@ -1908,7 +1908,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T05:17:43.887Z",
+    "last_updated": "2026-12-30T04:01:11.144Z",
     "original_repository_info": {
       "archived": false,
       "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with code",
@@ -1917,10 +1917,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-09-26T00:44:47Z",
-      "open_issues": 71,
+      "open_issues": 74,
       "owner": "ashishpatel26",
       "repo": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
-      "stars": 37969,
+      "stars": 38220,
       "topics": [
         "artificial-intelligence",
         "artificial-intelligence-projects",
